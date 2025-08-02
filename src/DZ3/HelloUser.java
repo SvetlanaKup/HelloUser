@@ -1,3 +1,5 @@
+package DZ3;
+
 import java.util.Scanner;
 
 public class HelloUser {
